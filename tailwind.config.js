@@ -1,6 +1,6 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
-  content: ["./**/*.{html,js}"],
+  content: ["./*.html", "./**/*.html", "./**/*.js", "!./node_modules/**"],
   theme: {
     fontFamily: {
       sans: ["Roboto", "sans-serif"],
